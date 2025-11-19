@@ -4,129 +4,230 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ISLAM</title>
+    <title>Islam Moamen - Graphic Designer</title>
     <link rel="stylesheet" href="index.css">
 </head>
 
 <body>
-    <header>
-        <img src="https://i.postimg.cc/9f3BYZ22/New-Project-4-copy-2.png" alt="logo" width="200">
-        <nav class="navication">
-            <ul>
-                <li> <a href="#AboutME">About Me</a></li>
-                <li><a href="#MyProjects">My Project</a></li>
-                <li> <a href="#ContactMe">Contact Me</a></li>
-            </ul>
-        </nav>
+    <!-- Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo-container">
+                <img src="https://i.postimg.cc/9f3BYZ22/New-Project-4-copy-2.png" alt="logo" class="logo">
+            </div>
+            <nav class="navigation">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#about" class="nav-link">About Me</a></li>
+                    <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
-    <hr>
-    <section class="hero">
-        <img class="hero" src="assets/svg/arrow.svg" alt="">
-        <div>
-            <p>
-            <h1 class="name">I'm Islam Moamen</h1>
-            </p>
-            <h1 class="title">Graphic Designer</h1>
 
-        </div>
-        <div class="heroBtns">
-            <a class="hireME" href="#ContactMe">
-                <p>HireMe</p>
-            </a>
-            <a class="cv" href="assets/CV.pdf" download target="_blank">DownloadCV
-                <img src="assets/svg/download.svg" alt="">
-            </a>
-        </div>
-        <img class="heroImg" src="assets/svg/Hero.svg" alt="">
-    </section>
-    <section class="aboutMe" id="AboutME">
-        <img src="assets/svg/AboutMe.svg" alt="aboutMeimg" class="aboutMeimg">
-        <div class="textContainer">
-            <div class="textTitel">
-                <h1 class="aboutName">About</h1>
-                <h1 class="aboutTitel">Me</h1>
-                <img src="assets/svg/lightbulb.svg" alt="ligt">
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-badge">
+                        <span class="badge-dot"></span>
+                        <span>Available for work</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="gradient-text">Islam Moamen</span>
+                    </h1>
+                    <h2 class="hero-subtitle">Creative Graphic Designer</h2>
+                    <p class="hero-description">
+                        Transforming ideas into stunning visual experiences. 
+                        Specialized in branding, social media design, and creative solutions.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">
+                            <span>Hire Me</span>
+                            <svg class="btn-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M4 10H16M16 10L10 4M16 10L10 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                        <a href="assets/CV.pdf" download class="btn btn-secondary">
+                            <svg class="btn-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M10 3V13M10 13L6 9M10 13L14 9M3 17H17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Download CV</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="hero-image-wrapper">
+                        <img src="assets/svg/Hero.svg" alt="Hero" class="hero-img">
+                        <div class="floating-card card-1">
+                            <div class="card-icon">🎨</div>
+                            <div class="card-text">Creative Design</div>
+                        </div>
+                        <div class="floating-card card-2">
+                            <div class="card-icon">✨</div>
+                            <div class="card-text">Pixel Perfect</div>
+                        </div>
+                        <div class="floating-card card-3">
+                            <div class="card-icon">🚀</div>
+                            <div class="card-text">Fast Delivery</div>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <p class="aboutMePar">Hey I'm Islam, a graphic designer passionate about creating engaging social media
-                designs and unique logos that express your visual ident</p>
-
+        </div>
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
     </section>
-    <section class="works" id="MyProjects">
-        <div class="worksContainer">
-            <div class="projectTitel">
-                <h1 class="aboutName">My Recent</h1>
-                <h1 class="aboutTitel">Projects</h1>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="about-image-wrapper">
+                        <img src="assets/svg/AboutMe.svg" alt="About Me" class="about-img">
+                        <div class="about-decoration"></div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <div class="section-header">
+                        <span class="section-label">Get to know me</span>
+                        <h2 class="section-title">
+                            About <span class="gradient-text">Me</span>
+                        </h2>
+                    </div>
+                    <p class="about-description">
+                        Hey! I'm Islam, a passionate graphic designer with a keen eye for detail and a love for creating 
+                        engaging visual content. I specialize in crafting unique brand identities, eye-catching social media 
+                        designs, and memorable logos that truly represent your vision.
+                    </p>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-icon">🎯</div>
+                            <div class="skill-info">
+                                <h4>Brand Identity</h4>
+                                <p>Creating cohesive visual systems</p>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">📱</div>
+                            <div class="skill-info">
+                                <h4>Social Media</h4>
+                                <p>Engaging content design</p>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">💡</div>
+                            <div class="skill-info">
+                                <h4>Creative Solutions</h4>
+                                <p>Innovative design thinking</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <ul>
-                <li>
-                    <a href="https://www.facebook.com/islam.moamen.2025" target="_blank">
-                        <img src="https://i.postimg.cc/L6cf0Lm4/PHOTO-2025-06-12-13-36-37.jpg" alt="">
-                    </a>
-                </li>
-                <li>
-                    <a href="https://www.facebook.com/islam.moamen.2025" target="_blank">
-                        <img src="https://i.postimg.cc/nLPQBDSt/masar.jpg" alt="">
-                    </a>
-                </li>
-                <li>
-                    <a href="https://www.facebook.com/islam.moamen.2025" target="_blank">
-                        <img src="https://i.postimg.cc/T3HP4XVV/New-Project-2.png" alt="">
-                    </a>
-                </li>
-            </ul>
-
-
-
-
-
-
-
-
         </div>
-
     </section>
 
-
-
-
-
-
-
-
-    </div>
-
-
-
-
-    </section>
-
-    <section class="contactContainer" id="ContactMe">
-
-        <div class="contactTitle">
-            <h1 class="aboutName">Contact</h1>
-            <h1 class="aboutTitel">Me</h1>
-        </div>
-        <div class="contact">
-            <div class="emailAndPhone">
-                <img src="assets/svg/Email.svg" alt="email logo">
-                <a href="mailto:abdelmoamenislam@gmail.com">
-                    <h3>abdelmoamenislam@gmail.com</h3>
+    <!-- Projects Section -->
+    <section class="projects-section" id="projects">
+        <div class="container">
+            <div class="section-header centered">
+                <span class="section-label">Portfolio</span>
+                <h2 class="section-title">
+                    My Recent <span class="gradient-text">Projects</span>
+                </h2>
+                <p class="section-description">
+                    A showcase of my latest design work and creative projects
+                </p>
+            </div>
+            <div class="projects-grid">
+                <a href="https://www.facebook.com/islam.moamen.2025" target="_blank" class="project-card">
+                    <div class="project-image">
+                        <img src="https://i.postimg.cc/L6cf0Lm4/PHOTO-2025-06-12-13-36-37.jpg" alt="Project 1">
+                        <div class="project-overlay">
+                            <div class="project-overlay-content">
+                                <h3>Brand Design</h3>
+                                <p>View Project →</p>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <a href="https://www.facebook.com/islam.moamen.2025" target="_blank" class="project-card">
+                    <div class="project-image">
+                        <img src="https://i.postimg.cc/nLPQBDSt/masar.jpg" alt="Project 2">
+                        <div class="project-overlay">
+                            <div class="project-overlay-content">
+                                <h3>Logo Design</h3>
+                                <p>View Project →</p>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <a href="https://www.facebook.com/islam.moamen.2025" target="_blank" class="project-card">
+                    <div class="project-image">
+                        <img src="https://i.postimg.cc/T3HP4XVV/New-Project-2.png" alt="Project 3">
+                        <div class="project-overlay">
+                            <div class="project-overlay-content">
+                                <h3>Social Media</h3>
+                                <p>View Project →</p>
+                            </div>
+                        </div>
+                    </div>
                 </a>
             </div>
-            <div class="emailAndPhone">
-                <img src="assets/svg/phone.svg" alt="phone logo">
-                <a href=" https://wa.me/201142834476">
-                    <h3>whats app</h3>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header centered">
+                <span class="section-label">Get in touch</span>
+                <h2 class="section-title">
+                    Contact <span class="gradient-text">Me</span>
+                </h2>
+                <p class="section-description">
+                    Let's work together on your next project
+                </p>
+            </div>
+            <div class="contact-grid">
+                <a href="mailto:abdelmoamenislam@gmail.com" class="contact-card">
+                    <div class="contact-icon">
+                        <img src="assets/svg/Email.svg" alt="Email">
+                    </div>
+                    <div class="contact-info">
+                        <h4>Email</h4>
+                        <p>abdelmoamenislam@gmail.com</p>
+                    </div>
+                </a>
+                <a href="https://wa.me/201142834476" target="_blank" class="contact-card">
+                    <div class="contact-icon">
+                        <img src="assets/svg/phone.svg" alt="Phone">
+                    </div>
+                    <div class="contact-info">
+                        <h4>WhatsApp</h4>
+                        <p>Let's chat on WhatsApp</p>
+                    </div>
                 </a>
             </div>
         </div>
-
-
     </section>
-    <hr>
-    <footer>
-        <p>Built by IM</p>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">© 2025 Islam Moamen. All rights reserved.</p>
+                <p class="footer-credit">Built with ❤️ by IM</p>
+            </div>
+        </div>
     </footer>
+
 </body>
 
 </html>
